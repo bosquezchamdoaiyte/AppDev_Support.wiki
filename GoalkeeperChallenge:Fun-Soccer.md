@@ -5,3 +5,28 @@ This game is not only fun and leisure, but also very test your reaction and judg
 ![](http://p1kpxlx93.bkt.clouddn.com/goalkeeper1.png)
 ![](http://p1kpxlx93.bkt.clouddn.com/goalkeeper2.png)
 
+Framework
+
+Center center server
+
+Dbproxy database agent
+
+Gate gateway server
+
+Hub micro service node
+
+File
+
+https://github.com/qianqians/abelkhan/wiki
+
+License
+
+LGPL-2.1
+
+Technical support
+
+juggle:https://github.com/qianqians/juggle
+
+jsonparse:https://github.com/qianqians/jsonparse
+
+meter:https://github.com/qianqians/meter
