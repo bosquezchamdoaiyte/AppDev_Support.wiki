@@ -5,5 +5,6 @@ Can you react quickly on the table on this table and break the door of your oppo
 
 Let's go!
 
-![](http://p1kpxlx93.bkt.clouddn.com/foosball1.png)
-![](http://p1kpxlx93.bkt.clouddn.com/foosball2.png)
+![](http://p1kpxlx93.bkt.clouddn.com/foosball1.PNG)
+![](http://p1kpxlx93.bkt.clouddn.com/foosball2.PNG)
+![](http://p1kpxlx93.bkt.clouddn.com/foosball3.PNG)
