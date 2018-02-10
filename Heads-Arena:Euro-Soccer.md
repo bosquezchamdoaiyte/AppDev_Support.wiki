@@ -7,3 +7,6 @@ You should control the player to shot the ball to the goal of the enemy, If you 
 
 Welcome to download it, have fun!
 
+![](http://p1x8ormit.bkt.clouddn.com/head1.png)
+![](http://p1x8ormit.bkt.clouddn.com/head2.png)
+![](http://p1x8ormit.bkt.clouddn.com/head3.png)
