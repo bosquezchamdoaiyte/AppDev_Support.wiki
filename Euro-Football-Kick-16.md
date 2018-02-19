@@ -7,3 +7,8 @@ The game tests your soccer shooting skills very well, with 3 lives every level. 
 [Features]
 
 The game is very fun and casual, come and download!
+
+![](http://p1x8ormit.bkt.clouddn.com/1x.png)
+![](http://p1x8ormit.bkt.clouddn.com/2x.png)
+![](http://p1x8ormit.bkt.clouddn.com/3x.png)
+![](http://p1x8ormit.bkt.clouddn.com/4x.png)
