@@ -1,5 +1,10 @@
-This is a funny foosball.It's very interesting!
-I think you remember this, this is what we played when we were young. Now you can play it.
+This is a funny foosball.It's very interesting! 
+
+[How to play]
+There are two modes: Man VS Computer and Man VC Man mode. Control the sense of control and shoot the ball into the other side,you will win.
+
+[Features]
+Very test your ability to respond, but also very interesting.
 
 Can you react quickly on the table on this table and break the door of your opponent?
 
