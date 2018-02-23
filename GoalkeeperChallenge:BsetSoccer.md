@@ -6,9 +6,8 @@ Goalkeeper Challenge is a goal-keeper soccer game, in the face of a strong oppon
 [Features]
 This game is not only fun and leisure, but also very test your reaction and judgment. Come and challenge!
 
-![](http://p1kpxlx93.bkt.clouddn.com/goalkeeper1.png)
-![](http://p1kpxlx93.bkt.clouddn.com/goalkeeper2.png)
-
+![](http://p1kpxlx93.bkt.clouddn.com/goal1.png)
+![](http://p1kpxlx93.bkt.clouddn.com/goal2.png)
 Framework
 
 Center center server
