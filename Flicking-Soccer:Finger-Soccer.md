@@ -5,3 +5,7 @@ Use your finger to control the direction and intensity of the player and shoot t
 
 [Features]
 Casual fun, easy fun!
+
+![](http://p1kpxlx93.bkt.clouddn.com/flick1.png)
+![](http://p1kpxlx93.bkt.clouddn.com/flick2.png)
+![](http://p1kpxlx93.bkt.clouddn.com/flick3.png)
