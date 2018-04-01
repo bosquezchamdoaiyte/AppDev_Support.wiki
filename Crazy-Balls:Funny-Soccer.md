@@ -1,4 +1,4 @@
-This is a very interesting football dodge game produced by HG3535(Happy Game 3535).
+This is a very interesting football dodge game.
 
 [How to play]
 
