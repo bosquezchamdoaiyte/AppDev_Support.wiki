@@ -1,4 +1,4 @@
-This is a very interesting button soccer game produced by HG3535(Happy Game 3535).
+This is a very interesting button soccer game produced by HG9393(Happy Game 9393).
 
 [How to play]
 Tap button players shoots the ball into each other's goal, you must control strength and direction!
