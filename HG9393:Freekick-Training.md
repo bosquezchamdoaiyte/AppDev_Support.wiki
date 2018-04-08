@@ -1,4 +1,4 @@
-This is very interesting training soccer produced by HG3535(Happy Game 3535).
+This is very interesting training soccer produced by HG9393(Happy Game 9393).
 [How to play]
 
 Touch the ball and drag the finger to set power and direction. Also you need to avoid obstacles or use props to shoot the ball into the goal.
