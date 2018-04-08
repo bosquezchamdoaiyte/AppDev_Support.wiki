@@ -2,3 +2,6 @@ The origins of the two - eleven (point two - eleven), which originated in France
 
 The game gives players 1,000 gold pieces of virtual currency, providing revenue at the end of each round. Tip: the game only applies to entertainment, strictly prohibit any gambling purpose, gambling has nothing to do with apple's consequences.
 
+![](http://p1kpxlx93.bkt.clouddn.com/1.png)
+![](http://p1kpxlx93.bkt.clouddn.com/2.PNG)
+![](http://p1kpxlx93.bkt.clouddn.com/3.PNG)
