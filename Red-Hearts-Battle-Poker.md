@@ -5,3 +5,5 @@ The red heart poker game is a card game with 4 people playing together (it can a
 - efficient, fast, reasonable game interface
 - everything is completely free here
 
+![](http://p1kpxlx93.bkt.clouddn.com/red1.png)
+![](http://p1kpxlx93.bkt.clouddn.com/red2.png)
