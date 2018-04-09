@@ -1,4 +1,4 @@
-This is a new football game produced by HG9393(Happy Game 9393). Use your finger to slide your players into the opponent's goal and get the ball to win.
+This is a new football game produced by HG6686(Happy Game 6686). Use your finger to slide your players into the opponent's goal and get the ball to win.
 
 Features: Simple and fun, easy to play. Are you the next Soccer Master? Come on!
 
