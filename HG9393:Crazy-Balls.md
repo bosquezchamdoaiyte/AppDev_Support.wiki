@@ -1,4 +1,4 @@
-This is a very interesting football dodge game.
+This is a very interesting football dodge game produced by HG9393.
 
 [How to play]
 
