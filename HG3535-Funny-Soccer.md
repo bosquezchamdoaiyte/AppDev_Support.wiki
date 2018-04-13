@@ -1,4 +1,4 @@
-This is a very funny football game produced by HG9393(Happy Game 9393 Company).
+This is a very funny football game produced by HG3535(Happy Game 3535 Company).
 
 [Play]
 Choose your favorite national team, follow the game guide, start your game. Use your head or foot to shoot the ball into the opponent's goal.
