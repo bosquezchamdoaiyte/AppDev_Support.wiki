@@ -6,6 +6,10 @@ There are two modes: Man VS Computer and Man VC Man mode. Control the sense of c
 [Features]
 Very test your ability to respond, but also very interesting.
 
+If you have any questions and suggestions, you can contact us.
+Telephone : +4403385908734
+Email : gyidgtz716@zoho.com
+
 
 `![](http://p1kpxlx93.bkt.clouddn.com/foos1.png)`
 ![](http://p1kpxlx93.bkt.clouddn.com/foos2.png)
